@@ -1,0 +1,146 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+
+  --color-brand: #d92d20;
+  --color-brand-dark: #b02217;
+  --color-accent: #d92d20;
+  --color-tint: #fdf0ee;
+  --color-canvas: #f6f7f9;
+  --color-ink: #1a2029;
+  --color-muted: #687386;
+  --color-line: #e6e9ef;
+  --color-success: #15803d;
+  --color-error: #d92d20;
+
+  --radius-control: 8px;
+  --radius-card: 10px;
+
+  --shadow-card: 0 1px 2px rgb(26 32 41 / 0.04), 0 6px 20px rgb(26 32 41 / 0.07);
+  --shadow-pop: 0 4px 8px rgb(26 32 41 / 0.05), 0 16px 40px rgb(26 32 41 / 0.12);
+
+  --animate-fade-in: fade-in 0.18s ease-out;
+  --animate-slide-in: slide-in 0.22s ease-out;
+  --animate-slide-up: slide-up 0.24s ease-out;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes slide-in {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+  @keyframes slide-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes slide-in-right {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+  button,
+  [role='button'],
+  summary,
+  select,
+  label[for] {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  input[type='number']::-webkit-inner-spin-button,
+  input[type='number']::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+  input[type='search']::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1240px] px-4 sm:px-6 lg:px-8;
+  }
+  .field {
+    @apply h-11 w-full rounded-control border border-line bg-white px-3.5 text-sm text-ink transition-colors placeholder:text-muted/70 hover:border-[#cfd6e0] focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20;
+  }
+  textarea.field {
+    @apply h-auto py-2.5;
+  }
+  .field-invalid {
+    @apply border-error hover:border-error focus:border-error focus:ring-error/20;
+  }
+  .checkbox {
+    @apply size-4 shrink-0 rounded-[4px] border-line accent-brand;
+  }
+  .btn-primary {
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-control bg-brand px-5 text-sm font-semibold text-white transition-colors hover:bg-brand-dark disabled:opacity-50;
+  }
+  .btn-outline {
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-control border border-line bg-white px-5 text-sm font-semibold text-ink transition-colors hover:border-ink/30 hover:bg-canvas;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+  .card {
+    @apply rounded-card border border-line bg-white shadow-card;
+  }
+  .skeleton {
+    @apply animate-pulse rounded-md bg-black/[0.07];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
