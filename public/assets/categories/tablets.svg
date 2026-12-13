@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img"><rect width="400" height="300" fill="#e6e3ff"/><circle cx="340" cy="40" r="90" fill="#cec9ff" opacity="0.6"/>
+<g stroke="#4f46e5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" transform="translate(64,10) scale(0.9)">
+    <rect x="58" y="30" width="124" height="164" rx="14" fill="none"/>
+    <circle cx="120" cy="180" r="5"/></g>
+<text x="200" y="272" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#312e81">Tablets</text></svg>

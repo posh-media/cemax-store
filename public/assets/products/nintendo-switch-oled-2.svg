@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img"><defs><linearGradient id="g119598141" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe4e9"/><stop offset="1" stop-color="#ffc9d6"/></linearGradient></defs>
+<rect width="800" height="800" fill="url(#g119598141)"/><circle cx="620" cy="600" r="200" fill="#ffc9d6" opacity="0.5"/><rect x="60" y="80" width="180" height="180" rx="36" fill="#ffc9d6" opacity="0.4"/>
+<g stroke="#e11d48" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" translate(280,240) scale(-1,1) translate(-240,0)>
+    <rect x="40" y="76" width="160" height="84" rx="36" fill="none"/>
+    <path d="M74 102 L74 134 M58 118 L90 118"/>
+    <circle cx="162" cy="106" r="7"/>
+    <circle cx="178" cy="126" r="7"/></g>
+<text x="400" y="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#881337">Nintendo Switch OLED</text>
+<text x="400" y="740" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="4" fill="#e11d48">CEMAX</text></svg>

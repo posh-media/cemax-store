@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img"><defs><linearGradient id="g348514763" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6e3ff"/><stop offset="1" stop-color="#cec9ff"/></linearGradient></defs>
+<rect width="800" height="800" fill="url(#g348514763)"/><circle cx="600" cy="120" r="180" fill="#cec9ff" opacity="0.55"/><circle cx="120" cy="660" r="140" fill="#cec9ff" opacity="0.4"/>
+<g stroke="#4f46e5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" translate(280,240)>
+    <rect x="58" y="30" width="124" height="164" rx="14" fill="none"/>
+    <circle cx="120" cy="180" r="5"/></g>
+<text x="400" y="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#312e81">Lenovo Tab M11</text>
+<text x="400" y="740" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="4" fill="#4f46e5">CEMAX</text></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img"><rect width="400" height="300" fill="#e0ecff"/><circle cx="340" cy="40" r="90" fill="#c2d6ff" opacity="0.6"/>
+<g stroke="#1d4ed8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" transform="translate(64,10) scale(0.9)">
+    <rect x="82" y="26" width="76" height="150" rx="16" fill="none"/>
+    <line x1="106" y1="44" x2="134" y2="44"/>
+    <circle cx="120" cy="160" r="6"/></g>
+<text x="200" y="272" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1e3a8a">Smartphones</text></svg>

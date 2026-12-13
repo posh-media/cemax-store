@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img"><rect width="400" height="300" fill="#ffedd5"/><circle cx="340" cy="40" r="90" fill="#ffd9ab" opacity="0.6"/>
+<g stroke="#ea580c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" transform="translate(64,10) scale(0.9)">
+    <rect x="46" y="78" width="148" height="100" rx="16" fill="none"/>
+    <path d="M86 78 L96 56 L144 56 L154 78" fill="none"/>
+    <circle cx="120" cy="128" r="30" fill="none"/>
+    <circle cx="120" cy="128" r="14" fill="none"/></g>
+<text x="200" y="272" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#7c2d12">Cameras &amp; Drones</text></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img"><rect width="400" height="300" fill="#d9fbe9"/><circle cx="340" cy="40" r="90" fill="#b5f5d2" opacity="0.6"/>
+<g stroke="#059669" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" transform="translate(64,10) scale(0.9)">
+    <path d="M48 116 L120 56 L192 116" fill="none"/>
+    <path d="M66 108 L66 178 L174 178 L174 108" fill="none"/>
+    <circle cx="120" cy="140" r="14" fill="none"/></g>
+<text x="200" y="272" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#065f46">Smart Home</text></svg>
